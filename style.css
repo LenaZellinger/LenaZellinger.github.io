@@ -144,6 +144,11 @@ a:hover {
      color: #DFA16B
 }
 
+.news-date {
+    color: #5a9b66;
+    font-weight: bold;
+}
+
 .special-link {
     color: black;
     text-decoration: none;
